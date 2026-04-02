@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface-dim: #131313;
+  --color-surface: #131313;
+  --color-primary: #ffb3b1;
+  --color-primary-container: #ff535b;
+  --color-on-primary-container: #5b000e;
+  --color-on-primary: #680011;
+  --color-on-surface: #e5e2e1;
+  --color-on-surface-variant: #e4bebc;
+  --color-tertiary: #e9c349;
+  --color-on-tertiary: #3c2f00;
+  --color-tertiary-container: #cca730;
+  --color-surface-container-lowest: #0e0e0e;
+  --color-surface-container-low: #1c1b1b;
+  --color-surface-container: #201f1f;
+  --color-surface-container-high: #2a2a2a;
+  --color-surface-container-highest: #353534;
+  --color-outline: #ab8987;
+  --color-secondary: #ffb780;
+  --color-secondary-container: #763c00;
+
+  --font-headline: "Epilogue", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(28, 27, 27, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(171, 137, 135, 0.1);
+  }
+  .text-glow-primary {
+    text-shadow: 0 0 20px rgba(255, 179, 177, 0.3);
+  }
+}
+
+body {
+  @apply bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary antialiased;
+}
